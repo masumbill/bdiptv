@@ -71,7 +71,7 @@ https://stream.ottplus.live/live/asian_tv_abr/index.m3u8
 https://app.uckingcrazy1.workers.dev/api/play/BTV.m3u8
 #EXTINF:-1 tvg-logo="https://ssl.com.bd/sites/default/files/BTV%20Logo%20Gallery.png" group-title="Bangladeshi",BTV News
 https://app.uckingcrazy1.workers.dev/api/play/BTV%20News.m3u8
-#EXTINF:-1 tvg-logo="https://ssl.com.bd/sites/default/files/BTV%20Logo%20Gallery.png" group-title="Bangladeshi",BTV Chattogram
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxHkNIpbBeSQmYNuznJs5qRlwPCmaWnjf3Sr1sSmYy2A&s=10" group-title="Bangladeshi",BTV Chattogram
 https://app.uckingcrazy1.workers.dev/api/play/BTV%20Chattogram.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG6En6mA0rmam1wT2Wl_om9G8ZkryFeV5kKA&s" group-title="Bangladeshi", Star News
 https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
