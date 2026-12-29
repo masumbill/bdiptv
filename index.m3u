@@ -756,8 +756,10 @@ https://dwqz6akge0ila.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
 
 # ─────────── SPORTS───────────
-#EXTINF:-1 group-title="Sports", T Sports
+#EXTINF:-1 group-title="Sports", T Sports 1
 http://103.151.60.162:2122/play/a030/index.m3u8
+#EXTINF:-1 group-title="Sports", T Sports 2
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 #EXTINF:-1 group-title="Sports", PTV
 https://flussonic.defineatoz.com/PTV/index.m3u8
 #EXTINF:-1 group-title="Sports", Cricket Gold
